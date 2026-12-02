@@ -107,6 +107,13 @@ feishu-claude-bridge/
 └─ .env.example
 ```
 
+### 合规与边界
+
+- 本项目只负责「把消息转给 Claude Code，再把结果送回飞书」，**不提供任何绕过计费、限额或地区限制的能力**；
+  使用第三方网关时，请自行确认其条款与 Anthropic 的使用政策。
+- `--allowedTools` 是 agent 运行时的能力约束，不是操作系统级沙箱；详见 [SECURITY.md](SECURITY.md)。
+- 单用户设计：请勿直接开群聊或对外开放，除非你自行加上按会话的发送者白名单。
+
 ### License
 
 MIT
