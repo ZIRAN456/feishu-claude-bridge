@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.good
+bridge.log
+bridge.log.old
+bridge.pid
+state.json
+reminders.json
+workspace/
+*.extracted.txt
+*.page*.png
+.DS_Store

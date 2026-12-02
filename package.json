@@ -1,0 +1,22 @@
+{
+  "name": "feishu-claude-bridge",
+  "version": "0.1.0",
+  "description": "Minimal Feishu/Lark bridge for Claude Code: single file, path-fenced tools, self-healing.",
+  "main": "src/bridge.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/boot.js",
+    "check": "node --check src/bridge.js"
+  },
+  "keywords": [
+    "feishu",
+    "lark",
+    "claude-code",
+    "bridge",
+    "bot"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.77.0"
+  }
+}
